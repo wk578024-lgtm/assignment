@@ -1,0 +1,41 @@
+body{
+background-color:rgb(164, 139, 143) ;
+    
+}
+
+.mw{
+    color: rgb(177, 106, 118);
+    font-style: italic;
+    font-size: 62px;
+    
+
+}
+#word{
+font-size: large;
+font-style: oblique;
+
+}
+h1{
+    font-size:62px ;
+    font-style: italic;
+    color: rgb(177, 106, 118) ;
+}
+#code{
+    font-size: large;
+font-style: oblique;
+}
+.list{
+    font-size:40px ;
+
+}
+.btn{
+    color: rgb(196, 64, 86);
+    background-color: rgb(190, 148, 162);
+
+
+}
+.btn:hover{
+    color:rgb(124, 18, 124) ;
+    background-color:rgb(167, 127, 167) ;
+    font-size: large;
+}
